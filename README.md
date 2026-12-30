@@ -187,22 +187,23 @@ A role-based attendance and infrastructure compliance monitoring platform featur
   </a>
 </p>
 
+
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Yadav-Amit-Anil&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yadav-Amit-Anil&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=Yadav-Amit-Anil&show_icons=true&theme=tokyonight&hide_border=true"
+    height="180"
+    alt="GitHub Statistics"
+  />
+
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Yadav-Amit-Anil&layout=compact&theme=tokyonight&hide_border=true"
+    height="180"
+    alt="Top Languages"
+  />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Yadav-Amit-Anil&theme=tokyonight&hide_border=true" />
-</p>
-
-<h2 align="center">🐍 Contribution Snake</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Yadav-Amit-Anil/Yadav-Amit-Anil/output/github-snake.svg" alt="GitHub Contribution Snake" />
-</p>
 
 <h2 align="center">🌱 Currently Learning & Exploring</h2>
 
