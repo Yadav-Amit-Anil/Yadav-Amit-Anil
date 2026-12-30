@@ -206,7 +206,11 @@ A role-based attendance and infrastructure compliance monitoring platform featur
   <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" alt="Productive Time" />
 </p>
 
+<h2 align="center">🐍 Contribution Snake</h2>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Yadav-Amit-Anil/Yadav-Amit-Anil/output/github-snake.svg" alt="GitHub Contribution Snake" />
+</p>
 
 <h2 align="center">🌱 Currently Learning & Exploring</h2>
 
