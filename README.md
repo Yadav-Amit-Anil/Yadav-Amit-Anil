@@ -79,8 +79,7 @@
 </p>
 
 
-
-## 🚀 Featured Projects
+<h2 align="center">🚀 Featured Projects</h2>
 
 <table>
 <tr>
@@ -90,7 +89,7 @@
 
 <p align="center">
 <a href="https://github.com/Yadav-Amit-Anil/KYROS">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Yadav-Amit-Anil&repo=KYROS&theme=tokyonight" />
+<img src="https://img.shields.io/badge/OPEN%20PROJECT-KYROS-181717?style=for-the-badge&logo=github&logoColor=white" alt="Open KYROS Repository" />
 </a>
 </p>
 
@@ -102,6 +101,14 @@ AI-powered, screen-free smart companion for children featuring emotion-aware int
 <strong>🏆 Smart India Hackathon Finalist</strong>
 </p>
 
+<p align="center">
+<strong>ESP32-S3 | Python | FastAPI | AI | NLP</strong>
+</p>
+
+<p align="center">
+<a href="https://github.com/Yadav-Amit-Anil/KYROS">View Repository →</a>
+</p>
+
 </td>
 
 <td width="50%" valign="top">
@@ -110,12 +117,20 @@ AI-powered, screen-free smart companion for children featuring emotion-aware int
 
 <p align="center">
 <a href="https://github.com/Yadav-Amit-Anil/phishing-url-proxy">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Yadav-Amit-Anil&repo=phishing-url-proxy&theme=tokyonight" />
+<img src="https://img.shields.io/badge/OPEN%20PROJECT-SCAMSHIELD-181717?style=for-the-badge&logo=github&logoColor=white" alt="Open SCAMSHIELD Repository" />
 </a>
 </p>
 
 <p align="center">
 Collaborative cybersecurity project for detecting phishing and malicious URLs using threat databases, MongoDB and VirusTotal API verification.
+</p>
+
+<p align="center">
+<strong>Node.js | JavaScript | MongoDB | Docker</strong>
+</p>
+
+<p align="center">
+<a href="https://github.com/Yadav-Amit-Anil/phishing-url-proxy">View Repository →</a>
 </p>
 
 </td>
@@ -127,8 +142,8 @@ Collaborative cybersecurity project for detecting phishing and malicious URLs us
 <h3 align="center">🏫 S.A.C.H. – Smart Attendance and Compliance Hub</h3>
 
 <p align="center">
-<a href="https://github.com/Yadav-Amit-Anil/Project-S.A.C.H">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Yadav-Amit-Anil&repo=Project-S.A.C.H&theme=tokyonight" />
+<a href="https://github.com/Yadav-Amit-Anil/Project-S.A.C.H.">
+<img src="https://img.shields.io/badge/OPEN%20PROJECT-S.A.C.H.-181717?style=for-the-badge&logo=github&logoColor=white" alt="Open S.A.C.H. Repository" />
 </a>
 </p>
 
@@ -136,10 +151,17 @@ Collaborative cybersecurity project for detecting phishing and malicious URLs us
 A role-based attendance and infrastructure compliance monitoring platform featuring computer vision-based headcount monitoring, audit workflows, attendance risk assessment and administrative dashboards.
 </p>
 
+<p align="center">
+<strong>React | FastAPI | Python | SQLAlchemy | SQLite</strong>
+</p>
+
+<p align="center">
+<a href="https://github.com/Yadav-Amit-Anil/Project-S.A.C.H.">View Repository →</a>
+</p>
+
 </td>
 </tr>
 </table>
-
 
 
 <h2 align="center">🏆 Achievements & Certifications</h2>
