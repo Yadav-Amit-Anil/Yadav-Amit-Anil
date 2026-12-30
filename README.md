@@ -168,3 +168,46 @@ A role-based attendance and infrastructure compliance monitoring platform featur
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Yadav-Amit-Anil&theme=tokyonight&hide_border=true" />
 </p>
+
+<h2 align="center">🐍 Contribution Snake</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Yadav-Amit-Anil/Yadav-Amit-Anil/output/github-snake.svg" alt="GitHub Contribution Snake" />
+</p>
+
+<h2 align="center">🌱 Currently Learning & Exploring</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Machine%20Learning-Exploring-blue?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Deep%20Learning-Exploring-purple?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/Computer%20Vision-Exploring-green?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/NLP-Exploring-orange?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <i>Building projects, strengthening fundamentals, and learning something new every day.</i>
+</p>
+
+<h2 align="center">🤝 Let's Connect & Collaborate!</h2>
+
+<p align="center">
+  I'm always interested in collaborating on innovative projects,
+  exploring new technologies, and connecting with fellow developers.
+</p>
+
+<p align="center">
+  <a href="mailto:2908amityad@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/yadav-amit-anil-825593424">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <b>⭐ If you like my work, consider starring my repositories!</b>
+</p>
+
+<p align="center">
+  <i>Thanks for visiting my profile! Happy Coding! 🚀</i>
+</p>
