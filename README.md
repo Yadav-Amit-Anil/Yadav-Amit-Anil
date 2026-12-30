@@ -1,22 +1,170 @@
-<h1 align="center">Hi 👋, I'm Yadav Amit Anil</h1>
-<h3 align="center">B.Tech CSE @ G.L. Bajaj Institute of Technology & Management | Aspiring AI/ML Engineer</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=yadav-amit-anil&label=Profile%20views&color=0e75b6&style=flat" alt="yadav-amit-anil" /> </p>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Yadav%20Amit%20Anil&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=yadav-amit-anil" alt="yadav-amit-anil" /></a> </p>
+  <h3>B.tech CSE @ GL Bajaj | Aspiring AI/ML Engineer</h3>
 
-- 📫 How to reach me **2908amityad@gmail.com**
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Building+Intelligent+Solutions;Exploring+AI%2C+ML+%26+Deep+Learning;Turning+Ideas+into+Reality" alt="Typing SVG" />
+  
+  <br/>
 
-<h3 align="left">Connect with me:</h3>
+  <img src="https://komarev.com/ghpvc/?username=Yadav-Amit-Anil&label=Profile%20Views&color=00D9FF&style=flat-square" alt="Profile Views" />
+</div>
+
+## 👨‍💻 About Me
+
+<img align="right" alt="Coding" width="300" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
+
+- 🎓 Pursuing **B.Tech in Computer Science & Engineering** at G.L. Bajaj Institute of Technology & Management.
+- 🤖 Aspiring **AI/ML Engineer** passionate about building intelligent solutions.
+- 💻 Interested in **Python, Machine Learning, Deep Learning and Computer Vision**.
+- 🚀 Building real-world projects using AI and Software Development.
+- 🏆 **Smart India Hackathon Finalist** with KYROS.
+- 📜 Successfully completed **Harvard CS50P – Introduction to Programming with Python**.
+- 🌱 Currently exploring advanced AI/ML concepts and improving my development skills.
+- 📫 Reach me at **2908amityad@gmail.com**.
+
+<br clear="both"/>
+
+
+## 🤝 Connect With Me
+
 <p align="left">
-<a href="https://linkedin.com/in/yadav-amit-anil-825593424" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="yadav-amit-anil-825593424" height="30" width="40" /></a>
+
+<a href="https://linkedin.com/in/yadav-amit-anil-825593424" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="mailto:2908amityad@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+</a>
+
+<a href="https://github.com/Yadav-Amit-Anil" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<a href="https://scholar.google.com/citations?user=wqgEDYoAAAAJ&hl=en" target="_blank">
+<img src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"/>
+</a>
+
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+## 🛠️ Languages and Tools
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=yadav-amit-anil&show_icons=true&locale=en&layout=compact" alt="yadav-amit-anil" /></p>
+<p align="left">
+  <a href="https://www.python.org/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=python" width="45" height="45" alt="Python"/>
+  </a>
+  <a href="https://www.cprogramming.com/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=c" width="45" height="45" alt="C"/>
+  </a>
+  <a href="https://isocpp.org/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=cpp" width="45" height="45" alt="C++"/>
+  </a>
+  <a href="https://www.java.com/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=java" width="45" height="45" alt="Java"/>
+  </a>
+  <a href="https://www.sqlite.org/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=sqlite" width="45" height="45" alt="SQLite"/>
+  </a>
+  <a href="https://git-scm.com/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=git" width="45" height="45" alt="Git"/>
+  </a>
+  <a href="https://github.com/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" width="45" height="45" alt="GitHub"/>
+  </a>
+  <a href="https://code.visualstudio.com/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=vscode" width="45" height="45" alt="VS Code"/>
+  </a>
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=yadav-amit-anil&show_icons=true&locale=en" alt="yadav-amit-anil" /></p>
+## 🚀 Featured Projects
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=yadav-amit-anil&" alt="yadav-amit-anil" /></p>
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🤖 KYROS</h3>
+
+<p align="center">
+<a href="https://github.com/Yadav-Amit-Anil/KYROS">
+</a>
+</p>
+
+<p align="center">
+AI-powered, screen-free smart companion for children featuring emotion-aware interaction, multilingual communication, storytelling and parental monitoring.
+</p>
+
+<p align="center">
+<strong>🏆 Smart India Hackathon Finalist</strong>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">🛡️ SCAMSHIELD</h3>
+
+<p align="center">
+<a href="https://github.com/Yadav-Amit-Anil/phishing-url-proxy">
+</a>
+</p>
+
+<p align="center">
+Collaborative cybersecurity project for detecting phishing and malicious URLs using threat databases, MongoDB and VirusTotal API verification.
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" valign="top">
+
+<h3 align="center">🏫 S.A.C.H. – Smart Attendance and Compliance Hub</h3>
+
+<p align="center">
+<a href="https://github.com/Yadav-Amit-Anil/Project-S.A.C.H">
+</a>
+</p>
+
+<p align="center">
+A role-based attendance and infrastructure compliance monitoring platform featuring computer vision-based headcount monitoring, audit workflows, attendance risk assessment and administrative dashboards.
+</p>
+
+</td>
+</tr>
+</table>
+
+<h2 align="center">🏆 Achievements & Certifications</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SIH-2026%20Finalist-success?style=for-the-badge&logo=hackclub&logoColor=white" />
+  <img src="https://img.shields.io/badge/Harvard-CS50P-blue?style=for-the-badge&logo=edx&logoColor=white" />
+</p>
+
+- 🥇 **SIH Finalist** — Selected as a finalist for the Smart India Hackathon with KYROS.
+- 🎓 **Harvard CS50P** — Completed CS50's Introduction to Programming with Python (2026).
+- 📊 **JEE Main** — Secured 92 percentile.
+- ⭐ **Class X Academic Achievement** — Ranked among the Top 5 students in school.
+- 🎯 **Tuition Fee Waiver (TFW)** — Secured a merit-based fee-waiver seat for undergraduate engineering admission.
+
+---
+
+<h3 align="center">📜 Certifications</h3>
+
+<p align="center">
+  <a href="https://cs50.harvard.edu/certificates/a82aad21-105b-4c75-be80-917658f7bf8a">
+    <img src="https://img.shields.io/badge/Harvard-CS50's%20Introduction%20to%20Programming%20with%20Python- A51C30?style=for-the-badge&logo=edx&logoColor=white" />
+  </a>
+</p>
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Yadav-Amit-Anil&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yadav-Amit-Anil&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Yadav-Amit-Anil&theme=tokyonight&hide_border=true" />
+</p>
