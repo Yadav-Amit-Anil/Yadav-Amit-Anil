@@ -78,6 +78,8 @@
   </a>
 </p>
 
+
+
 ## 🚀 Featured Projects
 
 <table>
@@ -88,6 +90,7 @@
 
 <p align="center">
 <a href="https://github.com/Yadav-Amit-Anil/KYROS">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Yadav-Amit-Anil&repo=KYROS&theme=tokyonight" />
 </a>
 </p>
 
@@ -107,6 +110,7 @@ AI-powered, screen-free smart companion for children featuring emotion-aware int
 
 <p align="center">
 <a href="https://github.com/Yadav-Amit-Anil/phishing-url-proxy">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Yadav-Amit-Anil&repo=phishing-url-proxy&theme=tokyonight" />
 </a>
 </p>
 
@@ -124,6 +128,7 @@ Collaborative cybersecurity project for detecting phishing and malicious URLs us
 
 <p align="center">
 <a href="https://github.com/Yadav-Amit-Anil/Project-S.A.C.H">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Yadav-Amit-Anil&repo=Project-S.A.C.H&theme=tokyonight" />
 </a>
 </p>
 
@@ -134,6 +139,8 @@ A role-based attendance and infrastructure compliance monitoring platform featur
 </td>
 </tr>
 </table>
+
+
 
 <h2 align="center">🏆 Achievements & Certifications</h2>
 
