@@ -188,21 +188,24 @@ A role-based attendance and infrastructure compliance monitoring platform featur
 </p>
 
 
-<h2 align="center">📊 GitHub Statistics</h2>
+
+
+<h2 align="center">📊 My GitHub Analytics</h2>
 
 <p align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=Yadav-Amit-Anil&show_icons=true&theme=tokyonight&hide_border=true"
-    height="180"
-    alt="GitHub Statistics"
-  />
-
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Yadav-Amit-Anil&layout=compact&theme=tokyonight&hide_border=true"
-    height="180"
-    alt="Top Languages"
-  />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Profile Details" />
 </p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="Repositories per Language" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most Used Commit Languages" />
+</p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="GitHub Statistics" />
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" alt="Productive Time" />
+</p>
+
 
 
 <h2 align="center">🌱 Currently Learning & Exploring</h2>
